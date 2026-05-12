@@ -1,0 +1,1382 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🕌 পশ্চিম এশিয়ার ইতিহাস | ১৫৬৬-১৯১৪ | অনার্স ৩য় বর্ষ</title>
+    <style>
+        :root {
+            --bg-deep: #121418;
+            --bg-surface: #1a1d24;
+            --bg-card: #fdfaf5;
+            --bg-card-back: #f8f3e9;
+            --amber: #d49340;
+            --amber-bright: #e6a54e;
+            --amber-pale: #f0d9b0;
+            --warm-red: #933431;
+            --warm-red-light: #b54a45;
+            --gold-acc: #c1934b;
+            --text-dark: #2a2218;
+            --text-light: #f2efe6;
+            --text-muted: #a0987a;
+            --border-amber: #c1934b;
+            --shadow-card: 0 8px 30px rgba(0, 0, 0, 0.35), 0 2px 6px rgba(0, 0, 0, 0.2);
+            --shadow-card-flipped: 0 14px 40px rgba(0, 0, 0, 0.5), 0 4px 14px rgba(0, 0, 0, 0.3);
+            --shadow-amber: 0 4px 22px rgba(212, 147, 64, 0.28);
+            --shadow-book: 0 24px 60px rgba(0, 0, 0, 0.55), 0 8px 20px rgba(0, 0, 0, 0.4);
+            --radius-lg: 18px;
+            --radius-md: 12px;
+            --radius-sm: 6px;
+            --transition-smooth: 0.5s cubic-bezier(0.23, 0.38, 0.32, 0.98);
+            --font-bn: 'Noto Sans Bengali', 'Kalpurush', 'Siyam Rupali', 'Vrinda', sans-serif;
+            --font-en: 'Crimson Text', 'Georgia', 'Times New Roman', serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+        body {
+            background: var(--bg-deep);
+            color: var(--text-light);
+            font-family: var(--font-bn);
+            line-height: 1.7;
+            min-height: 100vh;
+            overflow-x: hidden;
+            background-image:
+                radial-gradient(ellipse at 20% 5%, rgba(212, 147, 64, 0.06) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 90%, rgba(147, 52, 49, 0.05) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 50%, rgba(18, 20, 24, 0.96) 0%, transparent 80%),
+                url("data:image/svg+xml,%3Csvg width='70' height='70' viewBox='0 0 70 70' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M35 5 L38 28 L55 35 L38 42 L35 65 L32 42 L15 35 L32 28 Z' fill='rgba(212,147,64,0.03)'/%3E%3C/svg%3E");
+            background-attachment: fixed;
+        }
+
+        /* Floating particles */
+        .particles-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+        .particle {
+            position: absolute;
+            border-radius: 50%;
+            background: var(--amber-pale);
+            animation: floatUp var(--dur) ease-in infinite;
+            opacity: 0;
+        }
+        @keyframes floatUp {
+            0% {
+                transform: translateY(105vh) scale(0) rotate(0deg);
+                opacity: 0;
+            }
+            18% {
+                opacity: 0.5;
+            }
+            45% {
+                opacity: 0.14;
+                transform: translateY(38vh) scale(1.3) rotate(50deg);
+            }
+            100% {
+                transform: translateY(-10vh) scale(0.15) rotate(100deg);
+                opacity: 0;
+            }
+        }
+
+        .main-wrapper {
+            position: relative;
+            z-index: 1;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 18px 20px 50px;
+        }
+
+        /* ────────── HEADER ────────── */
+        .header {
+            text-align: center;
+            padding: 30px 14px 16px;
+            position: relative;
+        }
+        .header-mosque {
+            display: inline-block;
+            font-size: 3.5rem;
+            animation: iconFloat 3.6s ease-in-out infinite;
+            filter: drop-shadow(0 6px 24px rgba(212, 147, 64, 0.35));
+        }
+        @keyframes iconFloat {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            30% {
+                transform: translateY(-10px);
+            }
+            60% {
+                transform: translateY(-3px);
+            }
+        }
+        .header h1 {
+            font-size: clamp(1.6rem, 3.4vw, 2.4rem);
+            font-weight: 800;
+            letter-spacing: 1.2px;
+            font-family: var(--font-bn);
+            margin: 8px 0 4px;
+            background: linear-gradient(180deg, #f0d9b0 0%, #d49340 35%, #b8782a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .header .subtitle {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            letter-spacing: 2px;
+            word-spacing: 5px;
+            font-family: var(--font-en);
+            font-style: italic;
+        }
+        .header .ornament {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin: 10px 0;
+        }
+        .header .ornament-line {
+            width: 55px;
+            height: 1.8px;
+            background: linear-gradient(90deg, transparent, var(--amber-bright), transparent);
+        }
+        .header .ornament-star {
+            font-size: 0.65rem;
+            color: var(--amber-bright);
+            opacity: 0.7;
+        }
+        .badge-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+            justify-content: center;
+            margin-top: 8px;
+        }
+        .badge {
+            background: rgba(212, 147, 64, 0.06);
+            border: 1px solid rgba(212, 147, 64, 0.2);
+            padding: 6px 15px;
+            border-radius: 22px;
+            font-size: 0.8rem;
+            color: var(--amber-pale);
+            letter-spacing: 0.4px;
+            font-family: var(--font-bn);
+            transition: var(--transition-smooth);
+        }
+        .badge:hover {
+            background: rgba(212, 147, 64, 0.14);
+            border-color: var(--amber-bright);
+            box-shadow: 0 4px 18px rgba(212, 147, 64, 0.2);
+            transform: translateY(-2px);
+        }
+
+        /* ────────── 3D BOOK ────────── */
+        .book-stage {
+            display: flex;
+            justify-content: center;
+            margin: 22px 0 30px;
+            perspective: 1500px;
+        }
+        .book-3d {
+            width: 330px;
+            cursor: pointer;
+            perspective: 1200px;
+            transition: var(--transition-smooth);
+        }
+        .book-3d:hover {
+            transform: translateY(-10px);
+        }
+        .book-3d-inner {
+            position: relative;
+            width: 100%;
+            height: 440px;
+            transition: transform 0.8s cubic-bezier(0.4, 0, 0.12, 1);
+            transform-style: preserve-3d;
+        }
+        .book-3d.open .book-3d-inner {
+            transform: rotateY(-24deg);
+        }
+        .book-cover {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+            border-radius: 6px 18px 18px 6px;
+            box-shadow: var(--shadow-book);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 30px 18px;
+            text-align: center;
+            overflow: hidden;
+            z-index: 2;
+            transform-origin: left center;
+            border: 3px solid #6e3a2e;
+            position: relative;
+            background: linear-gradient(160deg, #2e1a14 0%, #4a2a1e 18%, #6e3a2e 40%, #543022 62%, #3a2016 85%, #201008 100%);
+        }
+        .book-cover::before {
+            content: '';
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            right: 14px;
+            bottom: 14px;
+            border: 2px solid rgba(212, 147, 64, 0.35);
+            border-radius: 4px 12px 12px 4px;
+            pointer-events: none;
+        }
+        .book-cover::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, rgba(255, 255, 255, 0.02) 0%, transparent 8%, transparent 92%, rgba(0, 0, 0, 0.3) 100%),
+                radial-gradient(ellipse at 50% 28%, rgba(212, 147, 64, 0.06) 0%, transparent 60%);
+            pointer-events: none;
+        }
+        .book-cover .book-icon {
+            font-size: 5rem;
+            margin-bottom: 12px;
+            animation: iconFloat 4.5s ease-in-out infinite;
+            filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.5));
+            position: relative;
+            z-index: 1;
+        }
+        .book-cover h2 {
+            font-size: 1.45rem;
+            color: #f0d9b0;
+            font-weight: 700;
+            font-family: var(--font-bn);
+            letter-spacing: 0.7px;
+            line-height: 1.4;
+            margin: 6px 0;
+            position: relative;
+            z-index: 1;
+        }
+        .book-cover .book-sub {
+            font-size: 0.78rem;
+            color: rgba(240, 217, 176, 0.55);
+            letter-spacing: 2.2px;
+            font-family: var(--font-en);
+            margin: 4px 0;
+            position: relative;
+            z-index: 1;
+        }
+        .book-cover .amber-line {
+            width: 55%;
+            height: 1.8px;
+            background: rgba(212, 147, 64, 0.5);
+            margin: 10px 0;
+            position: relative;
+            z-index: 1;
+        }
+        .book-cover .click-hint {
+            font-size: 0.76rem;
+            color: rgba(240, 217, 176, 0.5);
+            margin-top: 8px;
+            letter-spacing: 1.5px;
+            animation: softPulse 2.8s ease-in-out infinite;
+            position: relative;
+            z-index: 1;
+        }
+        @keyframes softPulse {
+            0%,
+            100% {
+                opacity: 0.4;
+            }
+            50% {
+                opacity: 0.85;
+            }
+        }
+        .book-spine {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 8px;
+            height: 100%;
+            background: linear-gradient(90deg, rgba(0, 0, 0, 0.5) 0%, transparent 100%);
+            border-radius: 4px 0 0 4px;
+        }
+        .book-pages {
+            position: absolute;
+            right: 0;
+            top: 2%;
+            width: 10px;
+            height: 96%;
+            background: repeating-linear-gradient(0deg,
+                    #fdfaf5 0px,
+                    #e8dcc0 1px,
+                    #fdfaf5 2px,
+                    #e8dcc0 3px);
+            border-radius: 0 4px 4px 0;
+            opacity: 0.5;
+        }
+
+        /* ────────── CONTENT AREA ────────── */
+        .content-area {
+            display: none;
+            animation: fadeSlideIn 0.6s ease forwards;
+        }
+        .content-area.active {
+            display: block;
+        }
+        @keyframes fadeSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(32px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(212, 147, 64, 0.07);
+            border: 1px solid rgba(212, 147, 64, 0.2);
+            color: var(--amber-pale);
+            padding: 9px 22px;
+            border-radius: 26px;
+            cursor: pointer;
+            font-family: var(--font-bn);
+            font-size: 0.92rem;
+            letter-spacing: 0.5px;
+            transition: var(--transition-smooth);
+            margin-bottom: 20px;
+        }
+        .back-btn:hover {
+            border-color: var(--amber-bright);
+            background: rgba(212, 147, 64, 0.14);
+            box-shadow: 0 4px 20px rgba(212, 147, 64, 0.25);
+            transform: translateX(-4px);
+        }
+        .subject-title {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .subject-title h2 {
+            font-size: 1.9rem;
+            color: var(--amber-bright);
+            font-family: var(--font-bn);
+            letter-spacing: 0.7px;
+        }
+        .subject-title .code {
+            color: var(--text-muted);
+            font-family: var(--font-en);
+            font-size: 0.9rem;
+            letter-spacing: 2.5px;
+            font-style: italic;
+        }
+
+        /* ────────── TABS ────────── */
+        .tab-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+            justify-content: center;
+            margin-bottom: 26px;
+            position: sticky;
+            top: 14px;
+            z-index: 10;
+            background: rgba(18, 20, 24, 0.9);
+            backdrop-filter: blur(20px);
+            padding: 12px 10px;
+            border-radius: 36px;
+            border: 1px solid rgba(212, 147, 64, 0.16);
+        }
+        .tab-btn {
+            padding: 9px 18px;
+            border-radius: 26px;
+            border: 1px solid transparent;
+            background: transparent;
+            color: var(--text-muted);
+            cursor: pointer;
+            font-family: var(--font-bn);
+            font-size: 0.84rem;
+            letter-spacing: 0.4px;
+            transition: var(--transition-smooth);
+            white-space: nowrap;
+        }
+        .tab-btn:hover {
+            color: var(--amber-pale);
+            border-color: rgba(212, 147, 64, 0.35);
+            background: rgba(212, 147, 64, 0.05);
+        }
+        .tab-btn.active {
+            background: var(--warm-red);
+            color: #fdfaf5;
+            border-color: var(--warm-red-light);
+            font-weight: 600;
+            box-shadow: 0 3px 18px rgba(147, 52, 49, 0.45);
+            letter-spacing: 0.6px;
+        }
+
+        /* ────────── TAB CONTENT ────────── */
+        .tab-content {
+            display: none;
+            animation: fadeSlideIn 0.45s ease forwards;
+        }
+        .tab-content.active {
+            display: block;
+        }
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 20px;
+            align-items: start;
+        }
+
+        /* ────────── QUESTION CARD (ISOLATED) ────────── */
+        .question-card {
+            height: 180px;
+            cursor: pointer;
+            perspective: 950px;
+            position: relative;
+            z-index: 1;
+            isolation: isolate;
+            transition: z-index 0s step-end, transform var(--transition-smooth);
+        }
+        .question-card:hover {
+            z-index: 5;
+            transform: translateY(-4px);
+        }
+        .question-card.flipped {
+            z-index: 8 !important;
+            transform: translateY(-4px);
+        }
+        .question-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.55s cubic-bezier(0.4, 0, 0.12, 1);
+            transform-style: preserve-3d;
+            will-change: transform;
+        }
+        .question-card.flipped .question-card-inner {
+            transform: rotateY(180deg);
+        }
+        .card-face {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+            border-radius: var(--radius-md);
+            padding: 20px 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            overflow: hidden;
+            outline: 1px solid transparent;
+        }
+        .card-front {
+            background: linear-gradient(170deg, #fdfaf5 0%, #f9f4ea 30%, #f6f0e2 100%);
+            z-index: 2;
+            box-shadow: var(--shadow-card);
+            border: 1px solid #d8c8a0;
+            transform: rotateY(0deg);
+            position: relative;
+        }
+        .card-front .corner {
+            position: absolute;
+            width: 15px;
+            height: 15px;
+            opacity: 0.3;
+            pointer-events: none;
+        }
+        .card-front .corner-tl {
+            top: 11px;
+            left: 11px;
+            border-top: 2px solid var(--amber);
+            border-left: 2px solid var(--amber);
+            border-radius: 2px 0 0 0;
+        }
+        .card-front .corner-tr {
+            top: 11px;
+            right: 11px;
+            border-top: 2px solid var(--amber);
+            border-right: 2px solid var(--amber);
+            border-radius: 0 2px 0 0;
+        }
+        .card-front .corner-bl {
+            bottom: 11px;
+            left: 11px;
+            border-bottom: 2px solid var(--amber);
+            border-left: 2px solid var(--amber);
+            border-radius: 0 0 0 2px;
+        }
+        .card-front .corner-br {
+            bottom: 11px;
+            right: 11px;
+            border-bottom: 2px solid var(--amber);
+            border-right: 2px solid var(--amber);
+            border-radius: 0 0 2px 0;
+        }
+        .card-front .question-text {
+            font-size: 0.96rem;
+            font-weight: 600;
+            color: #2a2218;
+            font-family: var(--font-bn);
+            line-height: 1.5;
+            position: relative;
+            z-index: 1;
+            padding: 0 4px;
+        }
+        .card-front .card-number {
+            position: absolute;
+            top: 9px;
+            right: 14px;
+            font-size: 0.7rem;
+            color: #9a8a60;
+            font-family: var(--font-en);
+            letter-spacing: 1.2px;
+            font-weight: 600;
+        }
+        .card-back {
+            background: linear-gradient(160deg, #2a1e18 0%, #1e1410 30%, #241a14 100%);
+            transform: rotateY(180deg);
+            border: 1px solid #5a4030;
+            box-shadow: var(--shadow-card-flipped), 0 0 30px rgba(212, 147, 64, 0.05);
+            z-index: 1;
+        }
+        .card-back .answer-label {
+            font-size: 0.68rem;
+            text-transform: uppercase;
+            letter-spacing: 3.5px;
+            color: #d0b898;
+            margin-bottom: 10px;
+            font-family: var(--font-en);
+            font-weight: 600;
+        }
+        .card-back .answer-text {
+            font-size: 0.94rem;
+            font-weight: 600;
+            color: #f0e2d0;
+            font-family: var(--font-bn);
+            line-height: 1.5;
+            position: relative;
+            z-index: 1;
+            padding: 0 4px;
+        }
+        .card-back .sparkle {
+            position: absolute;
+            pointer-events: none;
+            font-size: 1.1rem;
+            animation: sparkleDrift 2.8s ease-in-out infinite;
+        }
+        .card-back .sparkle:nth-child(3) {
+            top: 8%;
+            left: 7%;
+            animation-delay: 0s;
+        }
+        .card-back .sparkle:nth-child(4) {
+            bottom: 17%;
+            right: 8%;
+            animation-delay: 0.9s;
+        }
+        .card-back .sparkle:nth-child(5) {
+            top: 22%;
+            right: 13%;
+            animation-delay: 1.7s;
+        }
+        @keyframes sparkleDrift {
+            0%,
+            100% {
+                transform: translateY(0) scale(1);
+                opacity: 0.2;
+            }
+            50% {
+                transform: translateY(-7px) scale(1.4);
+                opacity: 0.75;
+            }
+        }
+
+        /* ────────── SEARCH & MODE ────────── */
+        .search-box {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        .search-input {
+            padding: 11px 20px;
+            border-radius: 30px;
+            border: 1px solid rgba(212, 147, 64, 0.2);
+            background: rgba(26, 29, 36, 0.75);
+            color: var(--text-light);
+            font-family: var(--font-bn);
+            font-size: 0.9rem;
+            width: 100%;
+            max-width: 460px;
+            outline: none;
+            transition: var(--transition-smooth);
+            letter-spacing: 0.4px;
+            backdrop-filter: blur(10px);
+        }
+        .search-input:focus {
+            border-color: var(--amber-bright);
+            box-shadow: 0 0 0 4px rgba(212, 147, 64, 0.06);
+        }
+        .search-input::placeholder {
+            color: var(--text-muted);
+            font-style: italic;
+        }
+        .mode-toggle {
+            display: flex;
+            gap: 7px;
+            justify-content: center;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+        .mode-btn {
+            padding: 7px 16px;
+            border-radius: 22px;
+            border: 1px solid rgba(212, 147, 64, 0.18);
+            background: transparent;
+            color: var(--text-muted);
+            cursor: pointer;
+            font-family: var(--font-bn);
+            font-size: 0.82rem;
+            transition: var(--transition-smooth);
+            letter-spacing: 0.4px;
+        }
+        .mode-btn.active {
+            background: var(--warm-red);
+            border-color: var(--warm-red-light);
+            color: #fdfaf5;
+            font-weight: 600;
+            box-shadow: 0 2px 14px rgba(147, 52, 49, 0.4);
+        }
+        .mode-btn:hover {
+            border-color: var(--amber-bright);
+            color: var(--amber-pale);
+        }
+
+        /* ────────── STATS ────────── */
+        .stats-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+            margin-bottom: 16px;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            font-family: var(--font-bn);
+        }
+        .stat-item {
+            background: rgba(212, 147, 64, 0.04);
+            padding: 5px 15px;
+            border-radius: 18px;
+            border: 1px solid rgba(212, 147, 64, 0.12);
+        }
+        .stat-item span {
+            color: var(--amber-bright);
+            font-weight: 600;
+        }
+
+        /* ────────── MASCOT ────────── */
+        .mascot {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 20;
+            pointer-events: none;
+            animation: mascotFloat 5.5s ease-in-out infinite;
+        }
+        @keyframes mascotFloat {
+            0%,
+            100% {
+                transform: translateY(0) rotate(0deg);
+            }
+            20% {
+                transform: translateY(-18px) rotate(-2deg);
+            }
+            48% {
+                transform: translateY(-6px) rotate(1deg);
+            }
+            76% {
+                transform: translateY(-14px) rotate(-1.5deg);
+            }
+        }
+        .mascot-body {
+            width: 72px;
+            height: 72px;
+            background: radial-gradient(circle at 40% 32%, #fdfaf5 0%, #d4a570 40%, #b8782a 100%);
+            border-radius: 48% 48% 44% 44%;
+            position: relative;
+            box-shadow: 0 8px 26px rgba(0, 0, 0, 0.5);
+            border: 2px solid rgba(212, 147, 64, 0.35);
+        }
+        .mascot-eyes {
+            position: absolute;
+            top: 18px;
+            left: 12px;
+            width: 19px;
+            height: 17px;
+            background: #121418;
+            border-radius: 50%;
+            box-shadow: 25px 0 0 #121418;
+        }
+        .mascot-eyes::after {
+            content: '';
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            background: #fff;
+            border-radius: 50%;
+            top: 4px;
+            left: 5px;
+            box-shadow: 25px 0 0 #fff;
+        }
+        .mascot-beak {
+            position: absolute;
+            width: 11px;
+            height: 7px;
+            background: #d49340;
+            border-radius: 50%;
+            top: 30px;
+            left: 30px;
+        }
+        .mascot-turban {
+            position: absolute;
+            top: -22px;
+            left: 4px;
+            width: 56px;
+            height: 36px;
+            background: linear-gradient(180deg, #fff 0%, #f0e6d0 40%, #c0a880 100%);
+            border-radius: 50% 50% 8px 8px;
+            transform: rotate(-3deg);
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.35);
+        }
+        .mascot-turban::after {
+            content: '';
+            position: absolute;
+            top: 8px;
+            left: 10px;
+            width: 36px;
+            height: 16px;
+            background: rgba(212, 147, 64, 0.5);
+            border-radius: 40%;
+        }
+        .mascot-turban-feather {
+            position: absolute;
+            top: -10px;
+            right: 8px;
+            width: 0;
+            height: 0;
+            border-left: 5px solid transparent;
+            border-right: 5px solid transparent;
+            border-bottom: 15px solid #d49340;
+            transform: rotate(8deg);
+            filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.3));
+        }
+
+        /* ────────── SCROLL TOP ────────── */
+        .scroll-top {
+            position: fixed;
+            bottom: 115px;
+            right: 24px;
+            z-index: 20;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(26, 29, 36, 0.85);
+            border: 1px solid rgba(212, 147, 64, 0.28);
+            color: var(--amber-bright);
+            cursor: pointer;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition-smooth);
+            opacity: 0;
+            pointer-events: none;
+            backdrop-filter: blur(10px);
+        }
+        .scroll-top.visible {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        .scroll-top:hover {
+            border-color: var(--amber-bright);
+            box-shadow: 0 4px 22px rgba(212, 147, 64, 0.35);
+            transform: translateY(-4px);
+        }
+
+        /* ────────── FOOTER ────────── */
+        .footer-note {
+            text-align: center;
+            margin-top: 44px;
+            padding: 16px;
+            color: var(--text-muted);
+            font-size: 0.78rem;
+            letter-spacing: 1px;
+            border-top: 1px solid rgba(212, 147, 64, 0.08);
+            font-family: var(--font-bn);
+            line-height: 1.9;
+        }
+
+        /* ────────── RESPONSIVE ────────── */
+        @media (max-width: 768px) {
+            .cards-grid {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+            .question-card {
+                height: 160px;
+            }
+            .book-3d {
+                width: 260px;
+            }
+            .book-3d-inner {
+                height: 350px;
+            }
+            .book-cover h2 {
+                font-size: 1.2rem;
+            }
+            .tab-nav {
+                gap: 5px;
+                padding: 8px 6px;
+                border-radius: 30px;
+            }
+            .tab-btn {
+                padding: 6px 11px;
+                font-size: 0.72rem;
+            }
+            .mascot {
+                bottom: 16px;
+                right: 8px;
+                transform: scale(0.6);
+            }
+            .scroll-top {
+                bottom: 90px;
+                right: 8px;
+            }
+            .card-front .question-text {
+                font-size: 0.86rem;
+            }
+            .card-back .answer-text {
+                font-size: 0.82rem;
+            }
+            .header h1 {
+                font-size: 1.4rem;
+            }
+        }
+        @media (max-width: 400px) {
+            .cards-grid {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+            .question-card {
+                height: 145px;
+            }
+            .book-3d {
+                width: 200px;
+            }
+            .book-3d-inner {
+                height: 270px;
+            }
+            .book-cover h2 {
+                font-size: 0.95rem;
+            }
+            .book-cover .book-icon {
+                font-size: 3.5rem;
+            }
+            .card-front {
+                padding: 12px 8px;
+            }
+            .card-back {
+                padding: 12px 8px;
+            }
+            .tab-btn {
+                padding: 4px 8px;
+                font-size: 0.66rem;
+            }
+        }
+
+        /* ────────── PRINT ────────── */
+        @media print {
+            body {
+                background: #fff;
+                color: #000;
+            }
+            .mascot,
+            .scroll-top,
+            .tab-nav,
+            .search-box,
+            .back-btn,
+            .particles-container,
+            .book-stage,
+            .mode-toggle,
+            .stats-bar,
+            .footer-note,
+            .badge-row,
+            .header .ornament {
+                display: none !important;
+            }
+            .content-area {
+                display: block !important;
+            }
+            .question-card {
+                break-inside: avoid;
+                height: auto;
+                border: 1px solid #ccc;
+            }
+            .card-face {
+                position: static !important;
+                backface-visibility: visible !important;
+                box-shadow: none !important;
+            }
+            .card-back {
+                transform: none !important;
+                background: #f5f5f5 !important;
+                color: #000 !important;
+            }
+            .card-back .answer-text {
+                color: #000 !important;
+            }
+            .question-card-inner {
+                transform: none !important;
+            }
+            .card-front .corner {
+                display: none;
+            }
+            .card-back .sparkle {
+                display: none;
+            }
+            .tab-content {
+                display: block !important;
+                margin-bottom: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="particles-container" id="particlesContainer"></div>
+
+    <div class="main-wrapper" id="mainWrapper">
+
+        <!-- HEADER -->
+        <header class="header">
+            <div class="header-mosque">🕌</div>
+            <h1>পশ্চিম এশিয়ার ইতিহাস</h1>
+            <div class="ornament">
+                <span class="ornament-line"></span><span class="ornament-star">✧</span><span class="ornament-line"></span>
+            </div>
+            <p class="subtitle">১৫৬৬–১৯১৪ · অনার্স ৩য় বর্ষ · বিষয় কোড: ২৩১৫০৫</p>
+            <div class="badge-row">
+                <span class="badge">🕌 অটোমান সাম্রাজ্য</span>
+                <span class="badge">⚔️ লেপান্টো যুদ্ধ</span>
+                <span class="badge">🏛️ তানজিমাত</span>
+                <span class="badge">📜 ১৮৭৬ সংবিধান</span>
+                <span class="badge">📅 ২০১৮–২০২২</span>
+                <span class="badge">✨ ৬০টি প্রশ্ন</span>
+            </div>
+        </header>
+
+        <!-- 3D BOOK -->
+        <div class="book-stage">
+            <div class="book-3d" id="book3d" onclick="openBook()">
+                <div class="book-3d-inner">
+                    <div class="book-cover">
+                        <div class="book-spine"></div>
+                        <div class="book-pages"></div>
+                        <div class="book-icon">📜</div>
+                        <h2>পশ্চিম এশিয়ার<br>ইতিহাস</h2>
+                        <div class="book-sub">১৫৬৬–১৯১৪</div>
+                        <div class="amber-line"></div>
+                        <div class="click-hint">🕯️ খুলতে স্পর্শ করো</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTENT AREA -->
+        <div class="content-area" id="contentArea">
+            <button class="back-btn" onclick="closeBook()">← 🕌 গ্রন্থাগারে ফিরে যাও</button>
+            <div class="subject-title">
+                <h2>🕌 পশ্চিম এশিয়ার ইতিহাস (১৫৬৬-১৯১৪)</h2>
+                <span class="code">অতি সংক্ষিপ্ত প্রশ্নোত্তর · ২০১৮–২০২২</span>
+            </div>
+            <div class="search-box">
+                <input type="text" class="search-input" id="searchInput" placeholder="🔍 প্রশ্ন খুঁজো... (বাংলায় লিখুন)" oninput="filterCards()">
+            </div>
+            <div class="mode-toggle" id="modeToggle">
+                <button class="mode-btn active" data-mode="flip">🔄 ফ্লিপ কার্ড</button>
+                <button class="mode-btn" data-mode="reveal">👁️ সব উত্তর দেখা</button>
+                <button class="mode-btn" data-mode="quiz">🧠 কুইজ মোড</button>
+            </div>
+            <div class="stats-bar" id="statsBar">
+                <span class="stat-item">📝 মোট প্রশ্ন: <span id="totalCount">0</span></span>
+                <span class="stat-item">✅ পড়া হয়েছে: <span id="seenCount">0</span></span>
+            </div>
+            <div class="tab-nav" id="tabNav"></div>
+            <div id="tabContents"></div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer-note">
+            🦉 <strong>টিপ:</strong> কার্ডে ক্লিক করলেই উত্তর দেখা যাবে · কুইজ মোডে নিজেকে পরীক্ষা করো · ৫ বছরের প্রশ্ন একসাথে! 🦉
+            <br>✨ অটোমান স্টাডি বাডি তৈরি করেছে · পরীক্ষায় উজ্জ্বল হবে! ✨
+        </div>
+    </div>
+
+    <!-- Mascot: Owl with Ottoman turban -->
+    <div class="mascot" title="তোমার অটোমান স্টাডি বাডি! 🦉">
+        <div class="mascot-body">
+            <div class="mascot-eyes"></div>
+            <div class="mascot-beak"></div>
+            <div class="mascot-turban">
+                <div class="mascot-turban-feather"></div>
+            </div>
+        </div>
+    </div>
+
+    <button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="উপরে যাও">⬆</button>
+
+    <script>
+        // ==================== DATA ====================
+        const yearData = {
+            '2022': {
+                label: '📅 ২০২২',
+                questions: [
+                    { q: 'অটোমান সাম্রাজ্যের প্রতিষ্ঠাতা কে ছিলেন?', a: 'সুলতান ওসমান।' },
+                    { q: 'মহান সুলাইমান কে ছিলেন?', a: 'অটোমান সাম্রাজ্যের দশম সুলতান।' },
+                    { q: 'সুলতান দ্বিতীয় সেলিমের পিতার নাম কী?', a: 'সুলতান সুলাইমান।' },
+                    { q: 'ঐতিহাসিক \'লেপান্টোর যুদ্ধ\' কত সালে সংঘটিত হয়?', a: '১৫৭১ সালে।' },
+                    { q: 'ক্রিমিয়ার অবস্থান কোথায়?', a: 'তুরস্কে (ঐতিহাসিক প্রেক্ষাপটে)।' },
+                    { q: 'কোন তুর্কি সুলতানকে \'Father of good work\' বলা হয়?', a: 'সুলতান দ্বিতীয় মাহমুদকে।' },
+                    { q: 'কাকে তুরস্কের \'পিটার দ্য গ্রেট\' বলা হয়?', a: 'সুলতান দ্বিতীয় মাহমুদকে।' },
+                    { q: 'কখন তুরস্কে প্রথম বিশ্ববিদ্যালয় প্রতিষ্ঠা হয়?', a: '১৮৭০ সালে।' },
+                    { q: 'কাকে \'মধ্যযুগের আলেকজান্ডার\' বলা হতো?', a: 'মুরাদকে।' },
+                    { q: 'সম্রাট আলেকজান্ডার কখন মিশর দখল করেন?', a: 'খ্রিস্টপূর্ব ৩৩২ সালে।' },
+                    { q: 'মিশরের প্রথম খেদিভ কে ছিলেন?', a: 'ইসমাইল পাশা।' },
+                    { q: 'ইরানে কাজার বংশের প্রতিষ্ঠাতা কে ছিলেন?', a: 'আগা মুহাম্মদ খান।' },
+                ]
+            },
+            '2021': {
+                label: '📅 ২০২১',
+                questions: [
+                    { q: 'অটোমান তুর্কিদের আদি বাসস্থান কোথায় ছিল?', a: 'মঙ্গোলিয়া, উত্তর চীন এবং মধ্য এশিয়া থেকে সাইবেরিয়া পর্যন্ত।' },
+                    { q: 'অটোমান সাম্রাজ্যের রাজধানী কোথায় ছিল?', a: 'কনস্টান্টিনোপল।' },
+                    { q: 'পাশা শব্দের অর্থ কী?', a: 'জেলা প্রশাসক।' },
+                    { q: '\'তানজিমাত\' শব্দের অর্থ কী?', a: 'সংস্কার বা পুনর্গঠন।' },
+                    { q: 'জেনিসারী কী?', a: 'অটোমান সাম্রাজ্যের নিয়মিত বাহিনী বা স্বতন্ত্র সেনাবাহিনী।' },
+                    { q: 'আধুনিক মিশরের প্রতিষ্ঠাতা কে ছিলেন?', a: 'মুহাম্মদ আলী পাশা।' },
+                    { q: 'প্যান ইসলামি আন্দোলনের জনক কে ছিলেন?', a: 'সৈয়দ জামাল উদ্দিন আফগানী।' },
+                    { q: 'লর্ড ক্রোমার কে ছিলেন?', a: 'মিশরে ব্রিটিশ কনসাল জেনারেল।' },
+                    { q: 'দেওয়ান-আল-ইরাদত কী?', a: 'অর্থ ও কোষাগার বিভাগ।' },
+                    { q: '"শায়খ আল বালাদ" কার উপাধি ছিল?', a: 'মিশরের শাসনকর্তার উপাধি।' },
+                    { q: 'কোন দেশকে ইউরোপের রুগ্ন ব্যক্তি বলা হতো?', a: 'তুরস্ককে।' },
+                    { q: 'ইরানে পাহলভী বংশের প্রতিষ্ঠাতা কে ছিলেন?', a: 'রেজা শাহ পাহলভী।' },
+                ]
+            },
+            '2020': {
+                label: '📅 ২০২০',
+                questions: [
+                    { q: 'অটোমান তুর্কি কারা?', a: 'ওসমানীয় বংশের প্রথম সুলতান ওসমানের বংশধর।' },
+                    { q: 'কুচুক কায়নারজির সন্ধি কখন স্বাক্ষরিত হয়?', a: '১৭৭৪ সালে।' },
+                    { q: 'সোকোল্লী কে ছিলেন?', a: 'সুলতান দ্বিতীয় সেলিমের প্রধান উজির।' },
+                    { q: 'সম্রাট আলেকজান্ডার কখন মিশর দখল করেন?', a: 'খ্রিস্টপূর্ব ৩৩২ সালে।' },
+                    { q: 'কাকে \'Salim the Sot\' উপাধি দেওয়া হয়েছিল?', a: 'অটোমান সুলতান দ্বিতীয় সেলিমকে।' },
+                    { q: 'তাকভীম-ই-ভিকারী কী?', a: 'একটি সংবাদপত্র।' },
+                    { q: 'ক্যাপিচুলেশন কী?', a: 'বিদেশি নাগরিকদের জানমাল রক্ষার দায়িত্ব গ্রহণের চুক্তি।' },
+                    { q: '\'ওয়াকফ\' শব্দের অর্থ কী?', a: 'পুণ্যের উদ্দেশ্যে প্রদত্ত দান সম্পত্তি।' },
+                    { q: 'সুয়েজ খাল কোথায় অবস্থিত?', a: 'মিশরে।' },
+                    { q: 'মিশরের প্রথম খেদিভ কে ছিলেন?', a: 'ইসমাইল পাশা।' },
+                    { q: 'মিল্লাত ব্যবস্থা কী?', a: 'অমুসলিমদের ধর্মীয় সম্প্রদায় হিসেবে সরকারি স্বীকৃতি।' },
+                    { q: 'ইরানে কাজার বংশের প্রতিষ্ঠাতা কে ছিলেন?', a: 'আগা মুহাম্মদ খান।' },
+                ]
+            },
+            '2019': {
+                label: '📅 ২০১৯',
+                questions: [
+                    { q: 'তুঘরল কে ছিলেন?', a: 'সুলতান ওসমানের পিতা।' },
+                    { q: 'অটোমান সাম্রাজ্যের রাজধানী কোথায় ছিল?', a: 'কনস্টান্টিনোপল।' },
+                    { q: 'ঐতিহাসিক \'লেপান্টোর যুদ্ধ\' কত সালে সংঘটিত হয়?', a: '১৫৭১ সালে।' },
+                    { q: '\'কাপিকুলি\' কী?', a: 'তুরস্কের বেতনভোগী সৈন্যদের বলা হতো।' },
+                    { q: 'জেনিসারী কী?', a: 'সুলতান ওরখান কর্তৃক প্রতিষ্ঠিত স্বতন্ত্র সেনাবাহিনী।' },
+                    { q: 'মামলুক শব্দের অর্থ কী?', a: 'ক্রীতদাস।' },
+                    { q: '\'তানজিমাত\' শব্দের অর্থ কী?', a: 'সংস্কার বা পুনর্গঠন।' },
+                    { q: 'দেওয়ান আল-ইরাদত কী?', a: 'অর্থ ও কোষাগার বিভাগ।' },
+                    { q: 'কনভেনশন অব লন্ডন কবে স্বাক্ষরিত হয়?', a: '১৮৪০ সালে।' },
+                    { q: '"শায়খ আল বালাদ" কার উপাধি ছিল?', a: 'মিশরের শাসনকর্তার উপাধি।' },
+                    { q: 'নেপোলিয়ান কত সালে মিশর জয় করেন?', a: '১৭৯৮ সালে।' },
+                    { q: 'টলেমি রাজবংশের প্রতিষ্ঠাতা কে?', a: 'টলেমি।' },
+                ]
+            },
+            '2018': {
+                label: '📅 ২০১৮',
+                questions: [
+                    { q: 'অটোমান সাম্রাজ্যের প্রতিষ্ঠাতা কে?', a: 'সুলতান ওসমান।' },
+                    { q: 'মহান সুলাইমান কে ছিলেন?', a: 'অটোমান সাম্রাজ্যের দশম সুলতান।' },
+                    { q: 'দ্বিতীয় সেলিমের উজির কে ছিলেন?', a: 'সোকোল্লী।' },
+                    { q: '\'খেদিভ\' অর্থ কী?', a: 'স্বাধীন সুলতান।' },
+                    { q: 'পাশা শব্দের অর্থ কী?', a: 'জেলা প্রশাসক।' },
+                    { q: 'মধ্যযুগের আলেকজান্ডার কাকে বলা হতো?', a: 'মুরাদকে।' },
+                    { q: 'তুরস্কের পিটার দি গ্রেট বলা হয় কাকে?', a: 'সুলতান দ্বিতীয় মাহমুদকে।' },
+                    { q: 'সুয়েজ খাল কোথায় অবস্থিত?', a: 'মিশরে।' },
+                    { q: 'প্যান-ইসলামি আন্দোলন কে শুরু করেন?', a: 'সৈয়দ জামাল উদ্দিন আফগানী।' },
+                    { q: 'লর্ড ক্রোমার কে ছিলেন?', a: 'মিশরে ব্রিটিশ কনসাল জেনারেল।' },
+                    { q: 'আধুনিক মিশরের প্রতিষ্ঠাতা বলা হয় কাকে?', a: 'মুহাম্মদ আলী পাশাকে।' },
+                    { q: 'ইরানের পাহলভী বংশের প্রতিষ্ঠাতা কে ছিলেন?', a: 'রেজা শাহ পাহলভী।' },
+                ]
+            },
+        };
+
+        const yearKeys = ['2022', '2021', '2020', '2019', '2018'];
+        let currentMode = 'flip';
+        let seenCards = new Set();
+        let bookOpen = false;
+        let activeYearKey = yearKeys[0];
+
+        // ==================== PARTICLES ====================
+        function createParticles() {
+            const container = document.getElementById('particlesContainer');
+            let html = '';
+            for (let i = 0; i < 50; i++) {
+                const size = Math.random() * 2 + 0.6;
+                const x = Math.random() * 100;
+                const dur = Math.random() * 9 + 7;
+                const delay = Math.random() * 8;
+                html += `<div class="particle" style="left:${x}%;width:${size}px;height:${size}px;--dur:${dur}s;animation-delay:${delay}s;"></div>`;
+            }
+            container.innerHTML = html;
+        }
+        createParticles();
+
+        // ==================== BOOK OPEN / CLOSE ====================
+        function openBook() {
+            bookOpen = true;
+            document.getElementById('book3d').classList.add('open');
+            document.getElementById('contentArea').classList.add('active');
+            document.querySelector('.book-stage').style.pointerEvents = 'none';
+            document.querySelector('.book-stage').style.opacity = '0.5';
+            seenCards.clear();
+            activeYearKey = yearKeys[0];
+            renderAll();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            updateScrollTop();
+        }
+
+        function closeBook() {
+            bookOpen = false;
+            document.getElementById('book3d').classList.remove('open');
+            document.getElementById('contentArea').classList.remove('active');
+            document.querySelector('.book-stage').style.pointerEvents = 'auto';
+            document.querySelector('.book-stage').style.opacity = '1';
+            document.getElementById('searchInput').value = '';
+            seenCards.clear();
+            updateStats();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            updateScrollTop();
+        }
+
+        // ==================== RENDER ====================
+        function renderAll() {
+            // Tab nav
+            let navHtml = '';
+            yearKeys.forEach((key, i) => {
+                navHtml += `<button class="tab-btn ${key===activeYearKey?'active':''}" data-year="${key}">${yearData[key].label} (${yearData[key].questions.length})</button>`;
+            });
+            document.getElementById('tabNav').innerHTML = navHtml;
+            document.getElementById('tabNav').addEventListener('click', function(e) {
+                const btn = e.target.closest('.tab-btn');
+                if (!btn) return;
+                const yearKey = btn.getAttribute('data-year');
+                if (yearKey) switchTab(yearKey, btn);
+            });
+
+            // Tab contents
+            let contentsHtml = '';
+            yearKeys.forEach((key) => {
+                contentsHtml += `<div class="tab-content ${key===activeYearKey?'active':''}" id="tab-${key}">`;
+                contentsHtml += `<div class="cards-grid" id="cardsGrid-${key}">`;
+                yearData[key].questions.forEach((item, qi) => {
+                    const cardId = `card-${key}-${qi}`;
+                    contentsHtml += `
+                <div class="question-card" id="${cardId}" data-year="${key}" data-index="${qi}">
+                  <div class="question-card-inner">
+                    <div class="card-face card-front">
+                      <span class="corner corner-tl"></span><span class="corner corner-tr"></span>
+                      <span class="corner corner-bl"></span><span class="corner corner-br"></span>
+                      <span class="card-number">${key} · #${qi+1}</span>
+                      <p class="question-text">${item.q}</p>
+                    </div>
+                    <div class="card-face card-back">
+                      <span class="sparkle">✨</span><span class="sparkle">💡</span><span class="sparkle">🌟</span>
+                      <span class="answer-label">— উত্তর —</span>
+                      <p class="answer-text">${item.a}</p>
+                    </div>
+                  </div>
+                </div>`;
+                });
+                contentsHtml += `</div></div>`;
+            });
+            document.getElementById('tabContents').innerHTML = contentsHtml;
+
+            // Attach card handlers via delegation
+            yearKeys.forEach(key => {
+                const grid = document.getElementById(`cardsGrid-${key}`);
+                if (grid) {
+                    grid.addEventListener('click', function(e) {
+                        const card = e.target.closest('.question-card');
+                        if (!card) return;
+                        handleCardClick(card);
+                    });
+                }
+            });
+
+            updateStats();
+            applyModeToAll();
+        }
+
+        function switchTab(yearKey, btn) {
+            activeYearKey = yearKey;
+            document.querySelectorAll('#tabNav .tab-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            document.querySelectorAll('#tabContents .tab-content').forEach(c => c.classList.remove('active'));
+            const target = document.getElementById(`tab-${yearKey}`);
+            if (target) target.classList.add('active');
+            applyModeToAll();
+        }
+
+        // ==================== CARD HANDLING ====================
+        function handleCardClick(card) {
+            if (!card) return;
+            const cardId = card.id;
+            if (currentMode === 'reveal') return;
+            card.classList.toggle('flipped');
+            if (card.classList.contains('flipped')) {
+                seenCards.add(cardId);
+                updateStats();
+            }
+        }
+
+        // ==================== MODES ====================
+        function setMode(mode, btn) {
+            currentMode = mode;
+            document.querySelectorAll('#modeToggle .mode-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            applyModeToAll();
+        }
+
+        function applyModeToAll() {
+            const activeContent = document.querySelector('#tabContents .tab-content.active');
+            if (!activeContent) return;
+            const cards = activeContent.querySelectorAll('.question-card');
+            cards.forEach(card => {
+                const cardId = card.id;
+                card.style.cursor = 'pointer';
+                if (currentMode === 'flip') {
+                    card.classList.remove('flipped');
+                    if (seenCards.has(cardId)) card.classList.add('flipped');
+                } else if (currentMode === 'reveal') {
+                    card.classList.add('flipped');
+                    seenCards.add(cardId);
+                    card.style.cursor = 'default';
+                } else if (currentMode === 'quiz') {
+                    card.classList.remove('flipped');
+                    seenCards.delete(cardId);
+                }
+            });
+            updateStats();
+        }
+
+        // Attach mode button handlers
+        document.querySelectorAll('#modeToggle .mode-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const mode = this.getAttribute('data-mode');
+                setMode(mode, this);
+            });
+        });
+
+        // ==================== SEARCH ====================
+        function filterCards() {
+            const query = document.getElementById('searchInput').value.toLowerCase().trim();
+            document.querySelectorAll('#tabContents .tab-content').forEach(tc => {
+                const cards = tc.querySelectorAll('.question-card');
+                let anyVisible = false;
+                cards.forEach(card => {
+                    const qText = card.querySelector('.question-text')?.textContent.toLowerCase() || '';
+                    const aText = card.querySelector('.answer-text')?.textContent.toLowerCase() || '';
+                    const matches = !query || qText.includes(query) || aText.includes(query);
+                    card.style.display = matches ? '' : 'none';
+                    if (matches) anyVisible = true;
+                    if (matches && query) {
+                        const qtEl = card.querySelector('.question-text');
+                        qtEl.innerHTML = highlightText(qtEl.textContent, query);
+                    } else if (matches && !query) {
+                        const qtEl = card.querySelector('.question-text');
+                        qtEl.textContent = qtEl.textContent;
+                    }
+                });
+                tc.style.display = anyVisible || !query ? '' : 'none';
+            });
+        }
+
+        function highlightText(text, query) {
+            if (!query) return text;
+            const escaped = query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+            const regex = new RegExp(`(${escaped})`, 'gi');
+            return text.replace(regex, '<span style="background:rgba(212,147,64,0.3);border-radius:3px;padding:1px 3px;color:#2a2218;">$1</span>');
+        }
+
+        // ==================== STATS ====================
+        function updateStats() {
+            let total = 0;
+            yearKeys.forEach(key => { total += yearData[key].questions.length; });
+            document.getElementById('totalCount').textContent = total;
+            document.getElementById('seenCount').textContent = seenCards.size;
+        }
+
+        // ==================== SCROLL TOP ====================
+        function updateScrollTop() {
+            const btn = document.getElementById('scrollTop');
+            if (window.scrollY > 350) btn.classList.add('visible');
+            else btn.classList.remove('visible');
+        }
+        window.addEventListener('scroll', updateScrollTop);
+
+        // ==================== KEYBOARD ====================
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && bookOpen) closeBook();
+            if (e.key === 'Enter' && !bookOpen) openBook();
+        });
+
+        // ==================== INIT ====================
+        console.log('🕌 পশ্চিম এশিয়ার ইতিহাস লোড হয়েছে! (অটোমান অ্যাম্বার সংস্করণ)');
+        console.log('🕯️ বইয়ে ক্লিক করো · Enter চাপো · ESC দিয়ে ফিরে আসো');
+        let totalQ = 0;
+        yearKeys.forEach(k => { totalQ += yearData[k].questions.length; });
+        console.log('📝 মোট প্রশ্ন:', totalQ, '· ৫টি সালের (২০১৮-২০২২)');
+        updateScrollTop();
+    </script>
+</body>
+</html>
